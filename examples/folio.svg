@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="517" viewBox="0 0 1120 517" role="img" aria-labelledby="title desc">
+<title id="title">Three readings fell. One rose.</title><desc id="desc">ILLUSTRATIVE DATA    /    FOUR STATIONS | Temperature (°C) | Open: dawn   /   Solid: dusk | North ridge 17.8 → 13.6 | Lake edge 15.7 → 13.1 | Town square 14.2 → 16.7 | Low meadow 12.8 → 11.1 | The square warmed by 2.5 °C. One pair per station cannot establish a seasonal pattern. | Synthetic example · paired.json</desc>
+<rect width="1120" height="517" fill="#FAF4E8"/>
+<g id="heading">
+<line x1="44.00" y1="18" x2="1076.00" y2="18" stroke="#813452" stroke-width="1.8"/>
+<text x="44.00" y="45" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" text-anchor="start" fill="#695963">ILLUSTRATIVE DATA / FOUR STATIONS</text>
+<text x="44.00" y="99" font-family="Georgia,Times New Roman,serif" font-size="39" font-weight="400" text-anchor="start" fill="#26192A">Three readings fell. One rose.</text>
+<text x="44.00" y="129" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#695963">Temperature (°C) · Open: dawn / Solid: dusk</text>
+</g>
+<g id="scale">
+<text x="331.00" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#695963">10.0</text>
+<line x1="331.00" y1="186" x2="331.00" y2="434" stroke="#DBD0BF" stroke-width="1"/>
+<text x="427.60" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#695963">12.0</text>
+<line x1="427.60" y1="186" x2="427.60" y2="434" stroke="#DBD0BF" stroke-width="1"/>
+<text x="524.20" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#695963">14.0</text>
+<line x1="524.20" y1="186" x2="524.20" y2="434" stroke="#DBD0BF" stroke-width="1"/>
+<text x="620.80" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#695963">16.0</text>
+<line x1="620.80" y1="186" x2="620.80" y2="434" stroke="#DBD0BF" stroke-width="1"/>
+<text x="717.40" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#695963">18.0</text>
+<line x1="717.40" y1="186" x2="717.40" y2="434" stroke="#DBD0BF" stroke-width="1"/>
+<text x="814.00" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#695963">20.0</text>
+<line x1="814.00" y1="186" x2="814.00" y2="434" stroke="#DBD0BF" stroke-width="1"/>
+</g>
+<g id="row-1"><title>North ridge 17.8 → 13.6</title>
+<line x1="44.00" y1="186" x2="1076.00" y2="186" stroke="#DBD0BF" stroke-width="1"/>
+<text x="44.00" y="223" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#26192A">North ridge</text>
+<text x="1076.00" y="223" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#26192A">17.8 → 13.6</text>
+<line x1="707.74" y1="217" x2="504.88" y2="217" stroke="#695963" stroke-width="2"/>
+<circle cx="707.74" cy="217" r="6" fill="#FAF4E8" stroke="#AB431B" stroke-width="2.6"/>
+<rect x="499.88" y="212" width="10" height="10" fill="#813452" transform="rotate(45 504.88 217)"/>
+</g>
+<g id="row-2"><title>Lake edge 15.7 → 13.1</title>
+<line x1="44.00" y1="248" x2="1076.00" y2="248" stroke="#DBD0BF" stroke-width="1"/>
+<text x="44.00" y="285" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#26192A">Lake edge</text>
+<text x="1076.00" y="285" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#26192A">15.7 → 13.1</text>
+<line x1="606.31" y1="279" x2="480.73" y2="279" stroke="#695963" stroke-width="2"/>
+<circle cx="606.31" cy="279" r="6" fill="#FAF4E8" stroke="#AB431B" stroke-width="2.6"/>
+<rect x="475.73" y="274" width="10" height="10" fill="#813452" transform="rotate(45 480.73 279)"/>
+</g>
+<g id="row-3"><title>Town square 14.2 → 16.7</title>
+<line x1="44.00" y1="310" x2="1076.00" y2="310" stroke="#DBD0BF" stroke-width="1"/>
+<text x="44.00" y="347" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#26192A">Town square</text>
+<text x="1076.00" y="347" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#26192A">14.2 → 16.7</text>
+<line x1="533.86" y1="341" x2="654.61" y2="341" stroke="#695963" stroke-width="2"/>
+<circle cx="533.86" cy="341" r="6" fill="#FAF4E8" stroke="#AB431B" stroke-width="2.6"/>
+<rect x="649.61" y="336" width="10" height="10" fill="#813452" transform="rotate(45 654.61 341)"/>
+</g>
+<g id="row-4"><title>Low meadow 12.8 → 11.1</title>
+<line x1="44.00" y1="372" x2="1076.00" y2="372" stroke="#DBD0BF" stroke-width="1"/>
+<text x="44.00" y="409" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#26192A">Low meadow</text>
+<text x="1076.00" y="409" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#26192A">12.8 → 11.1</text>
+<line x1="466.24" y1="403" x2="384.13" y2="403" stroke="#695963" stroke-width="2"/>
+<circle cx="466.24" cy="403" r="6" fill="#FAF4E8" stroke="#AB431B" stroke-width="2.6"/>
+<rect x="379.13" y="398" width="10" height="10" fill="#813452" transform="rotate(45 384.13 403)"/>
+</g>
+<line x1="44.00" y1="434" x2="1076.00" y2="434" stroke="#695963" stroke-width="1"/>
+<text x="44.00" y="465" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#26192A">The square warmed by 2.5 °C. One pair per station cannot establish a seasonal pattern.</text>
+<text x="44.00" y="491" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#695963">Source · Synthetic example · paired.json</text>
+</svg>

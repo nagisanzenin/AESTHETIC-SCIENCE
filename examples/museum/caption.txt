@@ -1,0 +1,9 @@
+Caption
+In this synthetic pilot, mean reverberation time fell 27%, from 1.32 to 0.96 seconds, across the five rooms with both readings. Each strip joins a room’s baseline (open circle) to its follow-up (solid dot). Four rooms had shorter times. In the foyer, sound lingered 0.2 seconds longer. The lab lacks a second reading and is excluded from both means. With one reading per condition, repeatability is unknown.
+Source   /   rooms.csv (synthetic museum pilot).
+
+Alt text
+Synthetic pilot. Mean reverberation time fell 27% across five paired rooms, from 1.32 to 0.96 seconds. Only the foyer had a longer reverberation time. The lab has no second reading.
+
+Detailed description
+Reverberation time in seconds, baseline to follow-up. Atrium, 2.9 to 1.8. Gallery, 1.5 to 1.0. Archive, 0.9 to 0.7. Studio, 0.7 to 0.5. Foyer, 0.6 to 0.8. Lab, 0.5 at baseline only.

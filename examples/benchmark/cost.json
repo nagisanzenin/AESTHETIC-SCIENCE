@@ -1,0 +1,51 @@
+{
+  "kind": "interval",
+  "title": "Lower total cost on all five models",
+  "context": "SWE-BENCH PRO    /    16 matched Python tasks per model",
+  "unit": "Total cost ratio",
+  "interval": "95% paired bootstrap CI",
+  "reference": 1,
+  "reference_label": "no skill",
+  "note": "One run per task and condition. Intervals resample tasks, so they exclude rerun variability.",
+  "source": "nagisanzenin/nonhuman · 43fb948 · 10,000 draws · seed 0",
+  "digits": 3,
+  "ticks": [
+    0.4,
+    0.6,
+    0.8,
+    1,
+    1.2
+  ],
+  "rows": [
+    [
+      "Claude Opus 5.5",
+      0.816446100912476,
+      0.7583837149614446,
+      0.8798623639509724
+    ],
+    [
+      "Gemini 4 Neon XHigh",
+      0.7657822367980808,
+      0.7215555352255238,
+      0.8105243186605008
+    ],
+    [
+      "Gemini 4 Hydrogen XHigh",
+      0.7073368152138179,
+      0.6452221243949425,
+      0.7698314676205604
+    ],
+    [
+      "DeepSeek V4.1 Flash-1214",
+      0.6960783287687623,
+      0.5719117507296324,
+      0.8119896992916442
+    ],
+    [
+      "GPT-6.3 Astra High",
+      0.5800781357565041,
+      0.49143463483273087,
+      0.6807997182542349
+    ]
+  ]
+}

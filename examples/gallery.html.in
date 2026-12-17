@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AESTHETIC-SCIENCE · Field studies</title>
+<style>
+:root{color-scheme:dark;--paper:#0d0d14;--ink:#f6f3ed;--dim:#c1bdcd;--line:#383640;--accent:#ffc0ae}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;width:min(92%,1120px)}
+nav,.tools,footer,.choices{display:flex;align-items:center;gap:16px;flex-wrap:wrap}nav,footer{padding:22px 0;border-bottom:1px solid var(--line);font:14px Menlo,monospace}
+nav a:first-child{margin-right:auto;color:var(--ink);font-weight:bold}
+a{color:var(--accent);text-underline-offset:5px}nav a{text-decoration:none}a:hover{text-decoration:underline}
+section,footer{border-top:1px solid var(--line);padding:52px 0 66px}
+.mast{display:block;width:100%;margin:10px 0}
+h1,h2,h3,p{margin:0}h1{font-size:1em}h2{font:normal clamp(32px,5vw,57px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:12px 0 22px}h3{font:600 19px/1.25 -apple-system,sans-serif;margin-top:22px}
+p{color:var(--dim);max-width:70ch;margin:10px 0 18px}.kicker{color:var(--accent);font:14px Menlo,monospace;letter-spacing:1px}
+.study{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+img{max-width:100%;display:block}
+button,select,.download{border:1px solid #706d7e;padding:10px 14px;background:#201d29;color:var(--ink);font:500 16px -apple-system,sans-serif;cursor:pointer;border-radius:5px}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}:focus-visible{outline:3px solid #ffa985;outline-offset:4px}.tools{margin:24px 0}label{font-size:15px;color:var(--dim)}
+select{margin-left:6px}.download{margin-left:auto;text-decoration:none}.hint{font-size:15px;color:var(--dim)}
+#fig{width:100%}.zoom{overflow:auto}.zoom img{min-width:720px}
+details{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}summary{cursor:pointer}
+textarea{box-sizing:border-box;background:#181620;color:var(--ink);border:1px solid #706d7e;width:100%;height:168px;padding:14px;font:16px/1.5 -apple-system,sans-serif}
+@media(max-width:790px){.study{grid-template-columns:1fr;gap:22px}.study img{width:100%;max-width:550px;margin:auto}.tools{gap:10px}.download{margin-left:0}nav{gap:10px;font-size:12px}nav a:first-child{width:100%}section{padding:34px 0}#fig{max-width:480px;margin:auto}body{font-size:16px}h1 img{width:108%;max-width:108%;margin-left:-4%}}
+</style>
+<nav aria-label="Studies"><a href="#start">AESTHETIC-SCIENCE</a><a href="#taste">Taste</a><a href="#palette">Palette</a><a href="#signal">Signal</a><a href="#brief">Brief</a></nav>
+<main id="start">
+<h1><img class="mast" alt="Aesthetic Science. Impress the eye. Inform the mind." src="@@cover@@"></h1>
+<section id="taste" class="study">
+<div>
+<div class="kicker">01 &nbsp; / &nbsp; EDITORIAL JUDGMENT</div>
+<h2>What stays with you?</h2>
+<p>A museum has six rooms and five complete pairs of acoustic readings. Compare two openings for the same page. One leads with a number, the other with a question.</p>
+<div class="choices" role="group" aria-label="Museum layout"><button type="button" aria-pressed="true" id="metric">Lead with the result</button><button type="button" aria-pressed="false" id="question">Lead with the question</button></div>
+<h3>Impress</h3>
+<p>Look away. Which detail can you still picture? Was it a number, the rhythm of the marks, or a particular room?</p>
+<h3>Inform</h3>
+<p>Which room moved in the opposite direction? Why does the headline describe five rooms? Did acoustics improve?</p>
+<details><summary>Check the interpretation</summary><p>The foyer rose from 0.6 to 0.8 seconds. The lab lacks a second reading. The two means use the same five rooms. A shorter time may or may not suit the intended space. These are synthetic data.</p></details>
+<details><summary>Read all measurements in seconds</summary><p>Baseline to follow-up. Atrium 2.9 to 1.8, gallery 1.5 to 1.0, archive 0.9 to 0.7, studio 0.7 to 0.5, foyer 0.6 to 0.8. Lab 0.5 with no follow-up.</p></details>
+</div>
+<a id="plate-link" href="@@museum/plate@@" download="museum.svg"><img id="plate" alt="Museum pilot. The mean fell 27% in five complete pairs. Download the editable SVG." src="@@museum/plate@@"></a>
+</section>
+<section id="palette">
+<div class="kicker">02 &nbsp; / &nbsp; CONTROLLED VARIATION</div>
+<h2>One comparison, ten voices.</h2>
+<p>Hold the data and scale fixed. Try a print treatment, a midnight background or a cool white field. Watch how the same numbers change in emphasis.</p>
+<div class="tools">
+<label>Study<select id="set"><option value="cost">Benchmark</option><option value="weather">Stations</option></select></label>
+<label>Direction<select id="theme">@@OPTIONS@@</select></label>
+<a class="download" id="export" download="figure.svg">Download SVG ↓</a>
+</div>
+<img id="fig" alt="Selected figure. The full description follows.">
+<p class="hint" id="info" role="status"></p>
+<details><summary>Read the data and limitations</summary><p id="values"></p></details>
+</section>
+<section id="signal">
+<div class="kicker">03 &nbsp; / &nbsp; ANALYTIC DRAWING</div>
+<h2>Let the equation draw the image.</h2>
+<p>The solid line traces the average of two sine waves. The dashed bounds trace the envelope. Follow the narrowing wave to see the two instants of complete cancellation.</p>
+<div class="zoom" tabindex="0" role="region" aria-label="Waveform, scroll horizontally on small screens"><img alt="Equal-amplitude sine waves at 20 and 22 Hz cancel at 0.25 and 0.75 seconds. The envelope peaks every half second." src="@@signal/beats@@"></div>
+<p class="hint">Signal = [sin(40πt) + sin(44πt)] / 2 = sin(42πt) cos(2πt). The envelope magnitude is |cos(2πt)|. Time t is in seconds.</p>
+</section>
+<section id="brief">
+<div class="kicker">04 &nbsp; / &nbsp; YOUR NEXT REPORT</div>
+<h2>A brief an agent can use.</h2>
+<p>Carry forward decisions about type, emphasis and evidence. Edit this local draft and copy it into your agent. Only your choices in this page are used.</p>
+<button type="button" id="compose">Draft from current choices</button>
+<p><label for="draft">Editable prompt</label></p><textarea id="draft"></textarea>
+</section>
+</main>
+<footer>MIT · AESTHETIC-SCIENCE <a href="https://github.com/nagisanzenin/AESTHETIC-SCIENCE">Source &amp; evidence</a></footer>
+<script>
+const by=id=>document.getElementById(id), views=@@VIEWS@@;
+const measure=matchMedia('(max-width:790px)');
+function choose(result){
+ by('metric').setAttribute('aria-pressed',result);
+ by('question').setAttribute('aria-pressed',!result);
+ by('plate').src=by('plate-link').href=result?'@@museum/plate@@':'@@museum/simple@@';
+}
+by('metric').onclick=()=>choose(true);by('question').onclick=()=>choose(false);
+function update(){
+ const key=by('set').value,theme=by('theme').value;
+ const src=views[key][theme][Number(measure.matches)];
+ by('fig').src=by('export').href=src;
+ by('export').download=key+'-'+theme+'.svg';
+ const svg=new DOMParser().parseFromString(new TextDecoder().decode(Uint8Array.from(atob(src.split(',')[1]),c=>c.charCodeAt(0))),'image/svg+xml');
+ by('fig').alt=svg.querySelector('title').textContent;
+ by('info').textContent=theme.toUpperCase()+'   /   '+(key==='cost'?'Measured token counts and list-price weights from nonhuman. The vertical line is the no-skill baseline.':'Synthetic example. The open mark is dawn and the solid mark is dusk.');
+ by('values').textContent=svg.querySelector('desc').textContent;
+}
+by('set').onchange=by('theme').onchange=update;
+measure.addEventListener('change',update);update();
+function compose(){
+ const result=by('metric').getAttribute('aria-pressed')==='true';
+ by('draft').value='Use $aesthetic-science. Design a report for [audience] about [question] using [source]. Start with the '+by('theme').value+' direction. Lead with '+(result?'a defensible result and its denominator':'a question before the main finding')+'. Make [detail] memorable. Readers must be able to verify [comparison] and spot [exception]. Preserve the units and uncertainty. Deliver [format] and editable source.';
+}
+by('compose').onclick=compose;compose();
+</script></html>

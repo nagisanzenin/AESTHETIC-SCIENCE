@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 1050 1485" role="img" aria-labelledby="title desc"><title id="title">Synthetic pilot. Mean reverberation time fell 27% across five paired rooms, from 1.32 to 0.96 seconds. Only the foyer had a longer reverberation time. The lab has no second reading.</title><desc id="desc">Reverberation time in seconds, baseline to follow-up. Atrium, 2.9 to 1.8. Gallery, 1.5 to 1.0. Archive, 0.9 to 0.7. Studio, 0.7 to 0.5. Foyer, 0.6 to 0.8. Lab, 0.5 at baseline only. Repeatability is unknown.</desc><rect width="1050" height="1485" fill="#faf5e9"/>
+<g id="header">
+<text x="100" y="108" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">MUSEUM  /  ACOUSTICS</text>
+<text x="950" y="108" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#202b27" text-anchor="end" font-style="normal" font-weight="normal">SYNTHETIC PILOT</text>
+<path d="M100 130L950 130" stroke="#202b27" stroke-width="2"/>
+<path d="M100 136L950 136" stroke="#202b27" stroke-width="1"/>
+<text x="88" y="342" font-family="Baskerville, Times New Roman, serif" font-size="225" letter-spacing="-9" fill="#a4381b" text-anchor="start" font-style="normal" font-weight="normal">27%</text>
+<text x="553" y="282" font-family="Baskerville, Times New Roman, serif" font-size="103" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="italic" font-weight="normal">shorter</text>
+<text x="556" y="341" font-family="Baskerville, Times New Roman, serif" font-size="34" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">mean reverberation time</text>
+<text x="100" y="424" font-family="Baskerville, Times New Roman, serif" font-size="32" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Across the five rooms with both readings, the mean fell</text>
+<text x="100" y="464" font-family="Baskerville, Times New Roman, serif" font-size="32" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">from 1.32 seconds at baseline to 0.96 seconds at follow-up.</text>
+</g><g id="chart">
+<path d="M100 530L950 530" stroke="#202b27" stroke-width="2"/>
+<text x="100" y="574" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">ROOM</text>
+<text x="278" y="574" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" letter-spacing="1.5" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">REVERBERATION TIME  /  SECONDS</text>
+<circle cx="740" cy="568" r="7" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="758" y="574" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Baseline</text>
+<circle cx="855" cy="568" r="7" fill="#a4381b" stroke="#a4381b" stroke-width="3"/>
+<text x="872" y="574" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Follow-up</text>
+<path d="M278.0 643L278.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="278.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">0.0</text>
+<path d="M346.0 643L346.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="346.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">0.5</text>
+<path d="M414.0 643L414.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="414.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">1.0</text>
+<path d="M482.0 643L482.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="482.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">1.5</text>
+<path d="M550.0 643L550.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="550.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">2.0</text>
+<path d="M618.0 643L618.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="618.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">2.5</text>
+<path d="M686.0 643L686.0 1133" stroke="#c5ba9f" stroke-width="1.15"/>
+<text x="686.0" y="628" font-family="Menlo, monospace" font-size="18" letter-spacing="0" fill="#535d54" text-anchor="middle" font-style="normal" font-weight="normal">3.0</text>
+<g id="Atrium">
+<text x="100" y="692" font-family="Baskerville, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Atrium</text>
+<path d="M532.8 674L532.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M536.8 674L536.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M540.8 674L540.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M544.8 674L544.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M548.8 674L548.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M552.8 674L552.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M556.8 674L556.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M560.8 674L560.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M564.8 674L564.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M568.8 674L568.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M572.8 674L572.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M576.8 674L576.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M580.8 674L580.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M584.8 674L584.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M588.8 674L588.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M592.8 674L592.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M596.8 674L596.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M600.8 674L600.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M604.8 674L604.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M608.8 674L608.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M612.8 674L612.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M616.8 674L616.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M620.8 674L620.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M624.8 674L624.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M628.8 674L628.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M632.8 674L632.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M636.8 674L636.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M640.8 674L640.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M644.8 674L644.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M648.8 674L648.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M652.8 674L652.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M656.8 674L656.8 690" stroke="#202b27" stroke-width="1.8"/>
+<path d="M660.8 674L660.8 690" stroke="#202b27" stroke-width="1.8"/>
+<circle cx="522.8" cy="682" r="9" fill="#a4381b" stroke="#a4381b" stroke-width="3"/>
+<circle cx="672.4" cy="682" r="9" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="788" y="690" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="normal" font-weight="normal">2.9</text>
+<text x="897" y="690" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#a4381b" text-anchor="middle" font-style="normal" font-weight="normal">1.8</text>
+</g>
+<g id="Gallery">
+<text x="100" y="774" font-family="Baskerville, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Gallery</text>
+<path d="M424.0 756L424.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M428.0 756L428.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M432.0 756L432.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M436.0 756L436.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M440.0 756L440.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M444.0 756L444.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M448.0 756L448.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M452.0 756L452.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M456.0 756L456.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M460.0 756L460.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M464.0 756L464.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M468.0 756L468.0 772" stroke="#202b27" stroke-width="1.8"/>
+<path d="M472.0 756L472.0 772" stroke="#202b27" stroke-width="1.8"/>
+<circle cx="414.0" cy="764" r="9" fill="#a4381b" stroke="#a4381b" stroke-width="3"/>
+<circle cx="482.0" cy="764" r="9" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="788" y="772" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="normal" font-weight="normal">1.5</text>
+<text x="897" y="772" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#a4381b" text-anchor="middle" font-style="normal" font-weight="normal">1.0</text>
+</g>
+<g id="Archive">
+<text x="100" y="856" font-family="Baskerville, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Archive</text>
+<path d="M383.2 838L383.2 854" stroke="#202b27" stroke-width="1.8"/>
+<path d="M387.2 838L387.2 854" stroke="#202b27" stroke-width="1.8"/>
+<path d="M391.2 838L391.2 854" stroke="#202b27" stroke-width="1.8"/>
+<circle cx="373.2" cy="846" r="9" fill="#a4381b" stroke="#a4381b" stroke-width="3"/>
+<circle cx="400.4" cy="846" r="9" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="788" y="854" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="normal" font-weight="normal">0.9</text>
+<text x="897" y="854" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#a4381b" text-anchor="middle" font-style="normal" font-weight="normal">0.7</text>
+</g>
+<g id="Studio">
+<text x="100" y="938" font-family="Baskerville, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Studio</text>
+<path d="M356.0 920L356.0 936" stroke="#202b27" stroke-width="1.8"/>
+<path d="M360.0 920L360.0 936" stroke="#202b27" stroke-width="1.8"/>
+<path d="M364.0 920L364.0 936" stroke="#202b27" stroke-width="1.8"/>
+<circle cx="346.0" cy="928" r="9" fill="#a4381b" stroke="#a4381b" stroke-width="3"/>
+<circle cx="373.2" cy="928" r="9" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="788" y="936" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="normal" font-weight="normal">0.7</text>
+<text x="897" y="936" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#a4381b" text-anchor="middle" font-style="normal" font-weight="normal">0.5</text>
+</g>
+<g id="Foyer">
+<text x="100" y="1020" font-family="Baskerville, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Foyer</text>
+<path d="M369.6 1002L369.6 1018" stroke="#202b27" stroke-width="1.8"/>
+<path d="M373.6 1002L373.6 1018" stroke="#202b27" stroke-width="1.8"/>
+<path d="M377.6 1002L377.6 1018" stroke="#202b27" stroke-width="1.8"/>
+<circle cx="386.8" cy="1010" r="9" fill="#a4381b" stroke="#a4381b" stroke-width="3"/>
+<circle cx="359.6" cy="1010" r="9" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="788" y="1018" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="normal" font-weight="normal">0.6</text>
+<text x="897" y="1018" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#a4381b" text-anchor="middle" font-style="normal" font-weight="normal">0.8</text>
+</g>
+<g id="Lab">
+<text x="100" y="1102" font-family="Baskerville, Times New Roman, serif" font-size="33" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Lab</text>
+<circle cx="346.0" cy="1092" r="9" fill="#faf5e9" stroke="#202b27" stroke-width="3"/>
+<text x="788" y="1100" font-family="Menlo, monospace" font-size="24" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="normal" font-weight="normal">0.5</text>
+<text x="897" y="1100" font-family="Baskerville, Times New Roman, serif" font-size="23" letter-spacing="0" fill="#202b27" text-anchor="middle" font-style="italic" font-weight="normal">Missing</text>
+</g>
+<path d="M100 1156L950 1156" stroke="#202b27" stroke-width="2"/>
+</g><g id="caption">
+<text x="100" y="1215" font-family="Baskerville, Times New Roman, serif" font-size="25" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Four rooms had shorter times. In the foyer, sound lingered 0.2 seconds longer.</text>
+<text x="100" y="1252" font-family="Baskerville, Times New Roman, serif" font-size="25" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">Each strip links two readings in one room. The lab lacks a second reading,</text>
+<text x="100" y="1289" font-family="Baskerville, Times New Roman, serif" font-size="25" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">so both means exclude it. With no repeat readings, we cannot tell how</text>
+<text x="100" y="1326" font-family="Baskerville, Times New Roman, serif" font-size="25" letter-spacing="0" fill="#202b27" text-anchor="start" font-style="normal" font-weight="normal">closely a second set of measurements would match the first.</text>
+<text x="100" y="1394" font-family="Menlo, monospace" font-size="17" letter-spacing="0" fill="#535d54" text-anchor="start" font-style="normal" font-weight="normal">SOURCE   /   rooms.csv</text>
+</g></svg>

@@ -1,0 +1,12 @@
+{
+  "carbon":     {"paper":"#0C1015","ink":"#F4F6F2","muted":"#ADB9C6","primary":"#C1FA58","secondary":"#FF996C","guide":"#27313C","type":"sans","mark":"circle"},
+  "folio":      {"paper":"#FAF4E8","ink":"#26192A","muted":"#695963","primary":"#813452","secondary":"#AB431B","guide":"#DBD0BF","type":"serif","mark":"diamond"},
+  "alpine":     {"paper":"#FFFFFF","ink":"#101828","muted":"#4C566B","primary":"#153EE3","secondary":"#BB342A","guide":"#DDE2EC","type":"sans","mark":"square"},
+  "tidal":      {"paper":"#06233A","ink":"#F0F9FF","muted":"#A3C2D4","primary":"#61EDD7","secondary":"#FFAC8C","guide":"#21445C","type":"sans","mark":"circle"},
+  "herbarium":  {"paper":"#F3F4E8","ink":"#172B20","muted":"#566353","primary":"#076244","secondary":"#A24526","guide":"#D2DBCA","type":"serif","mark":"circle"},
+  "letterpress":{"paper":"#FFFFFF","ink":"#101010","muted":"#525252","primary":"#101010","secondary":"#494949","guide":"#D5D5D5","type":"serif","mark":"square"},
+  "iris":       {"paper":"#1B1135","ink":"#FBF5FF","muted":"#C6B5DF","primary":"#DBAEFF","secondary":"#FFBC7E","guide":"#3A2C56","type":"serif","mark":"diamond"},
+  "vermilion":  {"paper":"#FFF6F1","ink":"#211617","muted":"#6E5553","primary":"#BD261D","secondary":"#2446AB","guide":"#ECD9CE","type":"sans","mark":"square"},
+  "porcelain":  {"paper":"#F1F7FA","ink":"#0C2238","muted":"#4E6074","primary":"#016767","secondary":"#6846A1","guide":"#CFDDE5","type":"sans","mark":"diamond"},
+  "ochre":      {"paper":"#251A14","ink":"#FFF4DD","muted":"#D5BFA7","primary":"#FFD079","secondary":"#8BCDED","guide":"#47372B","type":"serif","mark":"circle"}
+}

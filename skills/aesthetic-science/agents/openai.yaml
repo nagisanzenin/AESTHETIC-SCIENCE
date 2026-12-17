@@ -1,0 +1,4 @@
+interface:
+  display_name: "AESTHETIC-SCIENCE"
+  short_description: "Design precise, distinctive scientific reports and figures"
+  default_prompt: "Use $aesthetic-science to design a scientific figure and caption from these data. Verify the claim, units, and visual hierarchy."

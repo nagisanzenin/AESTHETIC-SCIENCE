@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="579" viewBox="0 0 1120 579" role="img" aria-labelledby="title desc">
+<title id="title">Lower total cost on all five models</title><desc id="desc">SWE-BENCH PRO    /    16 matched Python tasks per model | Total cost ratio | 95% paired bootstrap CI   ·   Dashed: no skill (1.000) | Claude Opus 5.5 0.816  [0.758, 0.880] | Gemini 4 Neon XHigh 0.766  [0.722, 0.811] | Gemini 4 Hydrogen XHigh 0.707  [0.645, 0.770] | DeepSeek V4.1 Flash-1214 0.696  [0.572, 0.812] | GPT-6.3 Astra High 0.580  [0.491, 0.681] | One run per task and condition. Intervals resample tasks, so they exclude rerun variability. | nagisanzenin/nonhuman · 43fb948 · 10,000 draws · seed 0</desc>
+<rect width="1120" height="579" fill="#0C1015"/>
+<g id="heading">
+<line x1="44.00" y1="18" x2="93.00" y2="18" stroke="#C1FA58" stroke-width="5"/>
+<text x="44.00" y="45" font-family="Menlo,Consolas,monospace" font-size="16" font-weight="400" text-anchor="start" fill="#ADB9C6">SWE-BENCH PRO / 16 matched Python tasks per model</text>
+<text x="44.00" y="99" font-family="Helvetica Neue,Arial,sans-serif" font-size="39" font-weight="700" text-anchor="start" fill="#F4F6F2">Lower total cost on all five models</text>
+<text x="44.00" y="129" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#ADB9C6">Total cost ratio · 95% paired bootstrap CI · Dashed: no skill (1.000)</text>
+</g>
+<g id="scale">
+<text x="331.00" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#ADB9C6">0.400</text>
+<line x1="331.00" y1="186" x2="331.00" y2="496" stroke="#27313C" stroke-width="1"/>
+<text x="451.75" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#ADB9C6">0.600</text>
+<line x1="451.75" y1="186" x2="451.75" y2="496" stroke="#27313C" stroke-width="1"/>
+<text x="572.50" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#ADB9C6">0.800</text>
+<line x1="572.50" y1="186" x2="572.50" y2="496" stroke="#27313C" stroke-width="1"/>
+<text x="693.25" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="600" text-anchor="middle" fill="#F4F6F2">1.000</text>
+<line x1="693.25" y1="186" x2="693.25" y2="496" stroke="#ADB9C6" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="814.00" y="171" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="400" text-anchor="middle" fill="#ADB9C6">1.200</text>
+<line x1="814.00" y1="186" x2="814.00" y2="496" stroke="#27313C" stroke-width="1"/>
+</g>
+<g id="row-1"><title>Claude Opus 5.5 0.816  [0.758, 0.880]</title>
+<line x1="44.00" y1="186" x2="1076.00" y2="186" stroke="#27313C" stroke-width="1"/>
+<text x="44.00" y="223" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#F4F6F2">Claude Opus 5.5</text>
+<text x="1076.00" y="223" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#F4F6F2">0.816  [0.758, 0.880]</text>
+<line x1="547.37" y1="217" x2="620.72" y2="217" stroke="#C1FA58" stroke-width="2.6"/>
+<line x1="547.37" y1="211" x2="547.37" y2="223" stroke="#C1FA58" stroke-width="2"/>
+<line x1="620.72" y1="211" x2="620.72" y2="223" stroke="#C1FA58" stroke-width="2"/>
+<circle cx="582.43" cy="217" r="6" fill="#C1FA58"/>
+</g>
+<g id="row-2"><title>Gemini 4 Neon XHigh 0.766  [0.722, 0.811]</title>
+<line x1="44.00" y1="248" x2="1076.00" y2="248" stroke="#27313C" stroke-width="1"/>
+<text x="44.00" y="285" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#F4F6F2">Gemini 4 Neon XHigh</text>
+<text x="1076.00" y="285" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#F4F6F2">0.766  [0.722, 0.811]</text>
+<line x1="525.14" y1="279" x2="578.85" y2="279" stroke="#C1FA58" stroke-width="2.6"/>
+<line x1="525.14" y1="273" x2="525.14" y2="285" stroke="#C1FA58" stroke-width="2"/>
+<line x1="578.85" y1="273" x2="578.85" y2="285" stroke="#C1FA58" stroke-width="2"/>
+<circle cx="551.84" cy="279" r="6" fill="#C1FA58"/>
+</g>
+<g id="row-3"><title>Gemini 4 Hydrogen XHigh 0.707  [0.645, 0.770]</title>
+<line x1="44.00" y1="310" x2="1076.00" y2="310" stroke="#27313C" stroke-width="1"/>
+<text x="44.00" y="347" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#F4F6F2">Gemini 4 Hydrogen XHigh</text>
+<text x="1076.00" y="347" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#F4F6F2">0.707  [0.645, 0.770]</text>
+<line x1="479.05" y1="341" x2="554.29" y2="341" stroke="#C1FA58" stroke-width="2.6"/>
+<line x1="479.05" y1="335" x2="479.05" y2="347" stroke="#C1FA58" stroke-width="2"/>
+<line x1="554.29" y1="335" x2="554.29" y2="347" stroke="#C1FA58" stroke-width="2"/>
+<circle cx="516.55" cy="341" r="6" fill="#C1FA58"/>
+</g>
+<g id="row-4"><title>DeepSeek V4.1 Flash-1214 0.696  [0.572, 0.812]</title>
+<line x1="44.00" y1="372" x2="1076.00" y2="372" stroke="#27313C" stroke-width="1"/>
+<text x="44.00" y="409" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#F4F6F2">DeepSeek V4.1 Flash-1214</text>
+<text x="1076.00" y="409" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#F4F6F2">0.696  [0.572, 0.812]</text>
+<line x1="434.79" y1="403" x2="579.74" y2="403" stroke="#C1FA58" stroke-width="2.6"/>
+<line x1="434.79" y1="397" x2="434.79" y2="409" stroke="#C1FA58" stroke-width="2"/>
+<line x1="579.74" y1="397" x2="579.74" y2="409" stroke="#C1FA58" stroke-width="2"/>
+<circle cx="509.76" cy="403" r="6" fill="#C1FA58"/>
+</g>
+<g id="row-5"><title>GPT-6.3 Astra High 0.580  [0.491, 0.681]</title>
+<line x1="44.00" y1="434" x2="1076.00" y2="434" stroke="#27313C" stroke-width="1"/>
+<text x="44.00" y="471" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#F4F6F2">GPT-6.3 Astra High</text>
+<text x="1076.00" y="471" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="400" text-anchor="end" fill="#F4F6F2">0.580  [0.491, 0.681]</text>
+<line x1="386.20" y1="465" x2="500.53" y2="465" stroke="#C1FA58" stroke-width="2.6"/>
+<line x1="386.20" y1="459" x2="386.20" y2="471" stroke="#C1FA58" stroke-width="2"/>
+<line x1="500.53" y1="459" x2="500.53" y2="471" stroke="#C1FA58" stroke-width="2"/>
+<circle cx="439.72" cy="465" r="6" fill="#C1FA58"/>
+</g>
+<line x1="44.00" y1="496" x2="1076.00" y2="496" stroke="#ADB9C6" stroke-width="1"/>
+<text x="44.00" y="527" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#F4F6F2">One run per task and condition. Intervals resample tasks, so they exclude rerun variability.</text>
+<text x="44.00" y="553" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#ADB9C6">Source · nagisanzenin/nonhuman · 43fb948 · 10,000 draws · seed 0</text>
+</svg>

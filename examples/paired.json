@@ -1,0 +1,11 @@
+{
+  "kind":"paired",
+  "title":"Three readings fell. One rose.",
+  "context":"ILLUSTRATIVE DATA    /    FOUR STATIONS",
+  "first":"dawn", "second":"dusk",
+  "unit":"Temperature (°C)",
+  "digits":1,"ticks":[10,12,14,16,18,20],
+  "rows":[["North ridge",17.8,13.6],["Lake edge",15.7,13.1],["Town square",14.2,16.7],["Low meadow",12.8,11.1]],
+  "note":"The square warmed by 2.5 °C. One pair per station cannot establish a seasonal pattern.",
+  "source":"Synthetic example · paired.json"
+}
