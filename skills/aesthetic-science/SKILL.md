@@ -1,7 +1,7 @@
 ---
 name: aesthetic-science
 description: Design, revise or critique scientific reports, data stories, research figures, diagrams, benchmark cards, dashboards and technical presentations. Use for requests involving visual taste, scientific communication, chart choice, uncertainty, readability or publication-ready evidence. Adapts to a brand or develops a distinct art direction.
-license: MIT
+license: LicenseRef-MITNC-1.0
 ---
 
 # AESTHETIC-SCIENCE

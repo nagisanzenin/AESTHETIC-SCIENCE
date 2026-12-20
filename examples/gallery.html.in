@@ -69,7 +69,7 @@ textarea{box-sizing:border-box;background:#181620;color:var(--ink);border:1px so
 <p><label for="draft">Editable prompt</label></p><textarea id="draft"></textarea>
 </section>
 </main>
-<footer>MIT · AESTHETIC-SCIENCE <a href="https://github.com/nagisanzenin/AESTHETIC-SCIENCE">Source &amp; evidence</a></footer>
+<footer>MITNC-1.0 · AESTHETIC-SCIENCE <a href="https://github.com/nagisanzenin/AESTHETIC-SCIENCE">Source &amp; evidence</a></footer>
 <script>
 const by=id=>document.getElementById(id), views=@@VIEWS@@;
 const measure=matchMedia('(max-width:790px)');

@@ -76,4 +76,4 @@ To recompute the benchmark JSON, pass a local clone of nonhuman containing commi
 
 Use separate checks for appeal, understanding and evidence. The [evaluation protocol](docs/EVALUATION.md) includes practical prompts, expected scientific invariants and limits of the current tests. The [research notes](skills/aesthetic-science/references/evidence.md) distinguish empirical findings, standards and design hypotheses.
 
-[MIT license](LICENSE)
+[MITNC-1.0](LICENSE)
